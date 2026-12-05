@@ -342,12 +342,27 @@ configured in `src/app.py`.
 The application currently runs locally and has not been
 deployed as a public website.
 
+## Interactive Power BI Dashboard
+
+To extend this MLOps pipeline into an executive business intelligence layer, I exported the model predictions, MLflow experiment metrics, and Kolmogorov-Smirnov (KS) drift test results into a 4-table **Star Schema** (`Dim_Income_Tier`, `Fact_Predictions`, `Fact_Model_Experiments`, `Fact_Data_Drift`) in Power BI Desktop.
+
+### Key Highlights
+- **Housing Market Explorer:** Compares actual vs. predicted California median house values across income tiers using explicit DAX measures and dynamic geospatial mapping.
+- **Model & Experiment Comparison:** Benchmarks R², MAE, and RMSE across 7 MLflow Random Forest hyperparameter runs and baseline models.
+- **Data Drift & Health Monitor:** Tracks KS-test statistics and p-values across 8 features, using a `CALCULATE(COUNTROWS(...))` KPI card to flag simulated drift in `MedInc` (`0.1656`).
+- **Row-Level Security (RLS):** Configured role-based filtering on `Dim_Income_Tier` to restrict analyst views by income bracket.
+
+> **Dashboard Files:** [View 3-Page PDF Report](reports/california_housing_dashboard.pdf) | [Download Power BI Source (.pbix)](reports/California_Housing_MLOps.pbix)
+
+![Housing Explorer](docs/images/page1_housing_explorer.png)
+![Model Comparison](docs/images/page2_model_comparison.png)
+![Data Drift Monitor](docs/images/page3_data_drift.png)
+
 ## Future Improvements
 
 - Expand experiment tracking and hyperparameter tuning.
 - Implement a prediction API using FastAPI.
 - Introduce scheduled data drift monitoring and automated model retraining.
-- Add model performance visualizations and an interactive dashboard.
 
 ## Author
 

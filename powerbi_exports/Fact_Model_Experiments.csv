@@ -1,0 +1,8 @@
+Run_ID,Model_Variant,Model_Family,Num_Trees,Max_Depth,MAE,RMSE,R2_Score,Source,Is_Best_Model
+b64c0f42,"Random Forest (trees=200, depth=None)",Random Forest,200,None,0.3296,0.5085,0.8026,MLflow Experiment,True
+bffe966f,"Random Forest (trees=200, depth=20)",Random Forest,200,20,0.33,0.509,0.8023,MLflow Experiment,False
+20c77647,"Random Forest (trees=150, depth=None)",Random Forest,150,None,0.33,0.509,0.8023,MLflow Experiment,False
+87692bd7,"Random Forest (trees=100, depth=None)",Random Forest,100,None,0.3313,0.5105,0.8012,MLflow Experiment,False
+d4271589,"Random Forest (trees=200, depth=15)",Random Forest,200,15,0.3353,0.5143,0.7982,MLflow Experiment,False
+baseline_dt,Decision Tree (Baseline),Decision Tree,N/A,None,0.4558,0.7152,0.6097,Baseline Benchmark,False
+baseline_lr,Linear Regression (Baseline),Linear Regression,N/A,N/A,0.5344,0.7413,0.5806,Baseline Benchmark,False

@@ -1,0 +1,9 @@
+Feature_Name,KS_Statistic,P_Value,Significance_Threshold,Drift_Detected,Drift_Status
+MedInc,0.1656,2.7335486075838007e-104,0.05,True,Drift Detected
+AveBedrms,0.0169,0.16680669326032083,0.05,False,Stable
+AveOccup,0.0156,0.2671863633948851,0.05,False,Stable
+Longitude,0.0144,0.3271313453322945,0.05,False,Stable
+Latitude,0.0138,0.3800493670826902,0.05,False,Stable
+Population,0.0129,0.4583640598298433,0.05,False,Stable
+HouseAge,0.0128,0.5078704095123456,0.05,False,Stable
+AveRooms,0.0096,0.8351463063618763,0.05,False,Stable
